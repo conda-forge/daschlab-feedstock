@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: daschlab
-  version: "1.1.1"
+  version: "1.1.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/daschlab-${{ version }}.tar.gz
-  sha256: 67be56f2e93e34a6ae6f9f711a5ae04d785dbb50b9486f1fb271143c9774450e
+  sha256: 3ca63fd0de45467a8c49f98754d362012a23cf25b2eceac7d9f3d061c0508f35
 
 build:
   number: 0
